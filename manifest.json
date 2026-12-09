@@ -1,0 +1,22 @@
+{
+  "name": "Ichika After Story",
+  "short_name": "Ichika",
+  "description": "Amasawa Ichika iOS Companion Visual Novel & Special Exam Mini-Games",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#171118",
+  "theme_color": "#1e151c",
+  "icons": [
+    {
+      "src": "./apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
